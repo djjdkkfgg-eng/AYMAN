@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="تواصل مع مجموعة المتخصصون المهنيون لخدمات الأعمال - نحن هنا لخدمتك">
+    <title>تواصل معنا | مجموعة المتخصصون المهنيون لخدمات الأعمال</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Tajawal:wght@400;500;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <!-- Loading Screen -->
+    <div class="loading">
+        <div class="loading-spinner"></div>
+    </div>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <a href="index.html" class="logo">
+                <img src="images/logo.jpg" alt="مجموعة المتخصصون المهنيون">
+                <div class="logo-text">
+                    <span class="ar">المتخصصون المهنيون</span>
+                    <span class="en">Professional Specialists Group</span>
+                </div>
+            </a>
+
+            <nav class="nav-menu">
+                <a href="index.html">الرئيسية</a>
+                <a href="about.html">من نحن</a>
+                <a href="services.html">خدماتنا</a>
+                <a href="blog.html">المدونة</a>
+                <a href="contact.html" class="active">تواصل معنا</a>
+                <a href="contact.html" class="btn btn-primary">احجز استشارة</a>
+            </nav>
+
+            <button class="mobile-menu-btn" aria-label="القائمة">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>تواصل معنا</h1>
+            <div class="breadcrumb">
+                <a href="index.html">الرئيسية</a>
+                <span>/</span>
+                <span>تواصل معنا</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section">
+        <div class="container">
+            <div class="contact-content">
+                <div class="contact-info slide-in-right">
+                    <h3>معلومات التواصل</h3>
+                    <p style="color: rgba(255,255,255,0.9); margin-bottom: 2rem;">نحن سعداء بتواصلك معنا. يمكنك الوصول
+                        إلينا عبر أي من الوسائل التالية:</p>
+
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h5>العنوان</h5>
+                            <p>الرياض، المملكة العربية السعودية<br>حي العليا، شارع العروبة<br>برج الأعمال، الطابق 15</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <i class="fas fa-phone-alt"></i>
+                        <div>
+                            <h5>الهاتف</h5>
+                            <p>+966 50 000 0000<br>+966 11 000 0000</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h5>البريد الإلكتروني</h5>
+                            <p>info@psg.com.sa<br>support@psg.com.sa</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <i class="fas fa-clock"></i>
+                        <div>
+                            <h5>ساعات العمل</h5>
+                            <p>الأحد - الخميس: 9 صباحاً - 5 مساءً<br>الجمعة والسبت: مغلق</p>
+                        </div>
+                    </div>
+
+                    <div class="social-links">
+                        <a href="https://wa.me/966500000000" target="_blank" aria-label="WhatsApp"><i
+                                class="fab fa-whatsapp"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                        <a href="#" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+                        <a href="#" aria-label="Snapchat"><i class="fab fa-snapchat-ghost"></i></a>
+                    </div>
+                </div>
+
+                <div class="contact-form slide-in-left">
+                    <h3>أرسل لنا رسالة</h3>
+                    <p style="color: var(--gray-600); margin-bottom: 2rem;">املأ النموذج أدناه وسنتواصل معك في أقرب وقت
+                    </p>
+
+                    <form id="contactForm">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="firstName">الاسم الأول *</label>
+                                <input type="text" id="firstName" name="firstName" required
+                                    placeholder="أدخل اسمك الأول">
+                            </div>
+                            <div class="form-group">
+                                <label for="lastName">الاسم الأخير *</label>
+                                <input type="text" id="lastName" name="lastName" required
+                                    placeholder="أدخل اسمك الأخير">
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="email">البريد الإلكتروني *</label>
+                                <input type="email" id="email" name="email" required placeholder="example@email.com">
+                            </div>
+                            <div class="form-group">
+                                <label for="phone">رقم الجوال *</label>
+                                <input type="tel" id="phone" name="phone" required placeholder="+966 5X XXX XXXX">
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="company">اسم الشركة / المؤسسة</label>
+                            <input type="text" id="company" name="company" placeholder="أدخل اسم شركتك (اختياري)">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="service">الخدمة المطلوبة *</label>
+                            <select id="service" name="service" required>
+                                <option value="">اختر الخدمة</option>
+                                <option value="accounting">خدمات المحاسبة</option>
+                                <option value="tax">الخدمات الضريبية</option>
+                                <option value="company">تأسيس الشركات</option>
+                                <option value="consulting">الاستشارات المالية</option>
+                                <option value="audit">التدقيق والمراجعة</option>
+                                <option value="hr">خدمات الموارد البشرية</option>
+                                <option value="other">خدمة أخرى</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">رسالتك *</label>
+                            <textarea id="message" name="message" required
+                                placeholder="اكتب رسالتك هنا... أخبرنا عن احتياجاتك وأي تفاصيل تريد مشاركتها معنا"></textarea>
+                        </div>
+
+                        <div class="form-group">
+                            <label style="display: flex; align-items: center; gap: 0.75rem; cursor: pointer;">
+                                <input type="checkbox" style="width: 20px; height: 20px;" required>
+                                <span style="font-size: 0.9rem;">أوافق على <a href="#"
+                                        style="color: var(--primary-teal);">سياسة الخصوصية</a> و<a href="#"
+                                        style="color: var(--primary-teal);">الشروط والأحكام</a></span>
+                            </label>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary" style="width: 100%;">
+                            <i class="fas fa-paper-plane"></i>
+                            إرسال الرسالة
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quick Contact Boxes -->
+    <section class="section" style="background: var(--gray-50);">
+        <div class="container">
+            <div class="section-header fade-in">
+                <h2>طرق التواصل السريع</h2>
+                <p>اختر الطريقة الأنسب لك للتواصل معنا</p>
+            </div>
+
+            <div class="services-grid" style="grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));">
+                <a href="https://wa.me/966500000000" target="_blank" class="service-card fade-in"
+                    style="text-align: center; cursor: pointer;">
+                    <div class="service-icon" style="margin: 0 auto 1rem; background: #25D366; color: white;">
+                        <i class="fab fa-whatsapp"></i>
+                    </div>
+                    <h4>واتساب</h4>
+                    <p style="margin-bottom: 0;">تواصل معنا مباشرة عبر واتساب للرد السريع على استفساراتك</p>
+                </a>
+
+                <a href="tel:+966500000000" class="service-card fade-in" style="text-align: center; cursor: pointer;">
+                    <div class="service-icon"
+                        style="margin: 0 auto 1rem; background: var(--primary-gradient); color: white;">
+                        <i class="fas fa-phone-alt"></i>
+                    </div>
+                    <h4>اتصل بنا</h4>
+                    <p style="margin-bottom: 0;">اتصل بنا مباشرة للتحدث مع أحد ممثلي خدمة العملاء</p>
+                </a>
+
+                <a href="mailto:info@psg.com.sa" class="service-card fade-in"
+                    style="text-align: center; cursor: pointer;">
+                    <div class="service-icon"
+                        style="margin: 0 auto 1rem; background: linear-gradient(135deg, #EA4335, #FBBC05); color: white;">
+                        <i class="fas fa-envelope"></i>
+                    </div>
+                    <h4>البريد الإلكتروني</h4>
+                    <p style="margin-bottom: 0;">أرسل لنا بريداً إلكترونياً وسنرد عليك خلال 24 ساعة</p>
+                </a>
+
+                <div class="service-card fade-in" style="text-align: center;">
+                    <div class="service-icon"
+                        style="margin: 0 auto 1rem; background: linear-gradient(135deg, #0077B5, #00A0DC); color: white;">
+                        <i class="fas fa-calendar-check"></i>
+                    </div>
+                    <h4>احجز موعد</h4>
+                    <p style="margin-bottom: 0;">احجز موعداً لزيارة مكتبنا أو لاجتماع افتراضي</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Map Section -->
+    <section class="section">
+        <div class="container">
+            <div class="section-header fade-in">
+                <h2>موقعنا</h2>
+                <p>يمكنك زيارتنا في مقرنا الرئيسي في الرياض</p>
+            </div>
+
+            <div class="fade-in" style="border-radius: 1.5rem; overflow: hidden; box-shadow: var(--shadow-lg);">
+                <!-- Placeholder for Google Maps -->
+                <div
+                    style="width: 100%; height: 400px; background: linear-gradient(135deg, var(--gray-100), var(--gray-200)); display: flex; flex-direction: column; align-items: center; justify-content: center;">
+                    <i class="fas fa-map-marked-alt"
+                        style="font-size: 4rem; color: var(--primary-teal); margin-bottom: 1rem;"></i>
+                    <h3 style="color: var(--gray-700);">خريطة الموقع</h3>
+                    <p style="color: var(--gray-500);">الرياض، حي العليا، شارع العروبة</p>
+                    <a href="https://maps.google.com" target="_blank" class="btn btn-primary" style="margin-top: 1rem;">
+                        <i class="fas fa-directions"></i>
+                        احصل على الاتجاهات
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="section" style="background: var(--gray-50);">
+        <div class="container">
+            <div class="section-header fade-in">
+                <h2>الأسئلة الشائعة</h2>
+                <p>إجابات على أكثر الأسئلة شيوعاً</p>
+            </div>
+
+            <div style="max-width: 800px; margin: 0 auto;">
+                <div class="service-card fade-in" style="margin-bottom: 1rem;">
+                    <h4 style="display: flex; align-items: center; gap: 1rem; color: var(--primary-teal);">
+                        <i class="fas fa-question-circle"></i>
+                        ما هي أوقات العمل لديكم؟
+                    </h4>
+                    <p style="margin-bottom: 0; padding-right: 2.5rem;">نعمل من الأحد إلى الخميس من الساعة 9 صباحاً حتى
+                        5 مساءً. يمكنك التواصل معنا عبر الواتساب في أي وقت.</p>
+                </div>
+
+                <div class="service-card fade-in" style="margin-bottom: 1rem;">
+                    <h4 style="display: flex; align-items: center; gap: 1rem; color: var(--primary-teal);">
+                        <i class="fas fa-question-circle"></i>
+                        هل تقدمون استشارات مجانية؟
+                    </h4>
+                    <p style="margin-bottom: 0; padding-right: 2.5rem;">نعم، نقدم استشارة أولية مجانية لفهم احتياجاتك
+                        وتقديم الحلول المناسبة لك.</p>
+                </div>
+
+                <div class="service-card fade-in" style="margin-bottom: 1rem;">
+                    <h4 style="display: flex; align-items: center; gap: 1rem; color: var(--primary-teal);">
+                        <i class="fas fa-question-circle"></i>
+                        كم يستغرق الرد على الاستفسارات؟
+                    </h4>
+                    <p style="margin-bottom: 0; padding-right: 2.5rem;">نحرص على الرد على جميع الاستفسارات خلال 24 ساعة
+                        كحد أقصى في أيام العمل الرسمية.</p>
+                </div>
+
+                <div class="service-card fade-in">
+                    <h4 style="display: flex; align-items: center; gap: 1rem; color: var(--primary-teal);">
+                        <i class="fas fa-question-circle"></i>
+                        هل يمكنني زيارة مكتبكم بدون موعد مسبق؟
+                    </h4>
+                    <p style="margin-bottom: 0; padding-right: 2.5rem;">نفضل حجز موعد مسبق لضمان توفر المختص المناسب
+                        لاستقبالك ومناقشة احتياجاتك.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-about">
+                    <a href="index.html" class="logo">
+                        <img src="images/logo.jpg" alt="مجموعة المتخصصون المهنيون">
+                    </a>
+                    <p>مجموعة المتخصصون المهنيون لخدمات الأعمال - شركة مهنية رائدة في تقديم خدمات المحاسبة والاستشارات
+                        المالية.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-column">
+                    <h4>روابط سريعة</h4>
+                    <ul>
+                        <li><a href="index.html"><i class="fas fa-chevron-left"></i> الرئيسية</a></li>
+                        <li><a href="about.html"><i class="fas fa-chevron-left"></i> من نحن</a></li>
+                        <li><a href="services.html"><i class="fas fa-chevron-left"></i> خدماتنا</a></li>
+                        <li><a href="blog.html"><i class="fas fa-chevron-left"></i> المدونة</a></li>
+                        <li><a href="contact.html"><i class="fas fa-chevron-left"></i> تواصل معنا</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-column">
+                    <h4>خدماتنا</h4>
+                    <ul>
+                        <li><a href="services.html"><i class="fas fa-chevron-left"></i> خدمات المحاسبة</a></li>
+                        <li><a href="services.html"><i class="fas fa-chevron-left"></i> الخدمات الضريبية</a></li>
+                        <li><a href="services.html"><i class="fas fa-chevron-left"></i> تأسيس الشركات</a></li>
+                        <li><a href="services.html"><i class="fas fa-chevron-left"></i> الاستشارات المالية</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-column">
+                    <h4>تواصل معنا</h4>
+                    <ul>
+                        <li><a href="tel:+966500000000"><i class="fas fa-phone"></i> +966 50 000 0000</a></li>
+                        <li><a href="mailto:info@psg.com.sa"><i class="fas fa-envelope"></i> info@psg.com.sa</a></li>
+                        <li><a href="#"><i class="fas fa-map-marker-alt"></i> الرياض، السعودية</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2024 مجموعة المتخصصون المهنيون. جميع الحقوق محفوظة.</p>
+                <div class="footer-bottom-links">
+                    <a href="#">سياسة الخصوصية</a>
+                    <a href="#">الشروط والأحكام</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Developer Credits -->
+    <div class="developer-credits">
+        <div class="container">
+            <div class="developer-info">
+                <span>المصور:</span>
+                <span class="dev-name">أيمن الصلوي</span>
+            </div>
+            <div class="developer-contact">
+                <a href="https://wa.me/966565347238" class="dev-contact-item" target="_blank">
+                    <i class="fab fa-whatsapp"></i>
+                    <span>0565347238</span>
+                </a>
+                <a href="tel:+966508507541" class="dev-contact-item">
+                    <i class="fas fa-phone-alt"></i>
+                    <span>0508507541</span>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Floating Action Button (FAB) - WhatsApp with + badge -->
+    <div class="fab-container" id="fabContainer">
+        <div class="fab-items">
+            <a href="tel:+966508507541" class="fab-item fab-phone" data-tooltip="اتصال">
+                <i class="fas fa-phone-alt"></i>
+            </a>
+            <a href="#" class="fab-item fab-twitter" data-tooltip="تويتر" target="_blank">
+                <i class="fab fa-twitter"></i>
+            </a>
+            <a href="#" class="fab-item fab-instagram" data-tooltip="انستقرام" target="_blank">
+                <i class="fab fa-instagram"></i>
+            </a>
+            <a href="#" class="fab-item fab-facebook" data-tooltip="فيسبوك" target="_blank">
+                <i class="fab fa-facebook-f"></i>
+            </a>
+            <a href="#" class="fab-item fab-linkedin" data-tooltip="لينكدإن" target="_blank">
+                <i class="fab fa-linkedin-in"></i>
+            </a>
+            <a href="#" class="fab-item fab-snapchat" data-tooltip="سناب شات" target="_blank">
+                <i class="fab fa-snapchat-ghost"></i>
+            </a>
+            <a href="#" class="fab-item fab-tiktok" data-tooltip="تيك توك" target="_blank">
+                <i class="fab fa-tiktok"></i>
+            </a>
+        </div>
+        <a href="https://wa.me/966565347238" class="fab-main" target="_blank" aria-label="واتساب">
+            <i class="fab fa-whatsapp"></i>
+            <span class="fab-badge" id="fabBadge"><i class="fas fa-plus"></i></span>
+        </a>
+    </div>
+
+    <!-- Back to Top -->
+    <a href="#" class="back-to-top" aria-label="العودة للأعلى">
+        <i class="fas fa-arrow-up"></i>
+    </a>
+
+    <script src="js/main.js"></script>
+    <script>
+        const fabContainer = document.getElementById('fabContainer');
+        const fabBadge = document.getElementById('fabBadge');
+        fabBadge.addEventListener('click', function (e) {
+            e.preventDefault();
+            e.stopPropagation();
+            fabContainer.classList.toggle('active');
+        });
+        document.addEventListener('click', function (e) {
+            if (!fabContainer.contains(e.target)) {
+                fabContainer.classList.remove('active');
+            }
+        });
+    </script>
+</body>
+
+</html>

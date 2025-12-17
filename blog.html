@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="مدونة مجموعة المتخصصون المهنيون - مقالات ونصائح في المحاسبة والضرائب وإدارة الأعمال">
+    <title>المدونة | مجموعة المتخصصون المهنيون لخدمات الأعمال</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Tajawal:wght@400;500;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <!-- Loading Screen -->
+    <div class="loading">
+        <div class="loading-spinner"></div>
+    </div>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <a href="index.html" class="logo">
+                <img src="images/logo.jpg" alt="مجموعة المتخصصون المهنيون">
+                <div class="logo-text">
+                    <span class="ar">المتخصصون المهنيون</span>
+                    <span class="en">Professional Specialists Group</span>
+                </div>
+            </a>
+
+            <nav class="nav-menu">
+                <a href="index.html">الرئيسية</a>
+                <a href="about.html">من نحن</a>
+                <a href="services.html">خدماتنا</a>
+                <a href="blog.html" class="active">المدونة</a>
+                <a href="contact.html">تواصل معنا</a>
+                <a href="contact.html" class="btn btn-primary">احجز استشارة</a>
+            </nav>
+
+            <button class="mobile-menu-btn" aria-label="القائمة">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>المدونة</h1>
+            <div class="breadcrumb">
+                <a href="index.html">الرئيسية</a>
+                <span>/</span>
+                <span>المدونة</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Blog Section -->
+    <section class="section">
+        <div class="container">
+            <!-- Categories -->
+            <div class="services-categories fade-in" style="margin-bottom: 3rem;">
+                <button class="category-btn active">الكل</button>
+                <button class="category-btn">المحاسبة</button>
+                <button class="category-btn">الضرائب</button>
+                <button class="category-btn">تأسيس الشركات</button>
+                <button class="category-btn">الاستشارات</button>
+                <button class="category-btn">أخبار وتحديثات</button>
+            </div>
+
+            <!-- Featured Post -->
+            <div class="fade-in"
+                style="background: var(--primary-gradient); border-radius: 1.5rem; overflow: hidden; margin-bottom: 3rem;">
+                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 2rem;">
+                    <div style="padding: 3rem;">
+                        <span
+                            style="background: rgba(255,255,255,0.2); color: white; padding: 0.5rem 1rem; border-radius: 50px; font-size: 0.875rem; display: inline-block; margin-bottom: 1rem;">مقال
+                            مميز</span>
+                        <h2 style="color: white; margin-bottom: 1rem;">التحديثات الجديدة في نظام ضريبة القيمة المضافة
+                            2024</h2>
+                        <p style="color: rgba(255,255,255,0.9); margin-bottom: 1.5rem;">تعرف على أهم التغييرات
+                            والتحديثات في نظام ضريبة القيمة المضافة وكيفية الامتثال للمتطلبات الجديدة لتجنب العقوبات...
+                        </p>
+                        <div
+                            style="display: flex; gap: 1.5rem; color: rgba(255,255,255,0.8); font-size: 0.9rem; margin-bottom: 1.5rem;">
+                            <span><i class="fas fa-calendar"></i> 15 ديسمبر 2024</span>
+                            <span><i class="fas fa-clock"></i> 8 دقائق قراءة</span>
+                        </div>
+                        <a href="#" class="btn btn-outline">اقرأ المقال</a>
+                    </div>
+                    <div
+                        style="background: linear-gradient(135deg, rgba(0,0,0,0.1), rgba(0,0,0,0.3)); display: flex; align-items: center; justify-content: center;">
+                        <i class="fas fa-file-invoice-dollar"
+                            style="font-size: 8rem; color: rgba(255,255,255,0.3);"></i>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Blog Grid -->
+            <div class="blog-grid">
+                <article class="blog-card fade-in">
+                    <div class="blog-image">
+                        <div
+                            style="width: 100%; height: 220px; background: linear-gradient(135deg, #0A8F7E, #0077B6); display: flex; align-items: center; justify-content: center;">
+                            <i class="fas fa-calculator" style="font-size: 4rem; color: white;"></i>
+                        </div>
+                        <span class="blog-category">المحاسبة</span>
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span><i class="fas fa-calendar"></i> 12 ديسمبر 2024</span>
+                            <span><i class="fas fa-clock"></i> 5 دقائق</span>
+                        </div>
+                        <h3>أفضل الممارسات في إعداد القوائم المالية</h3>
+                        <p>تعرف على أهم النصائح والإرشادات لإعداد قوائم مالية دقيقة ومتوافقة مع المعايير الدولية...</p>
+                        <a href="#" class="read-more-link">
+                            اقرأ المزيد
+                            <i class="fas fa-arrow-left"></i>
+                        </a>
+                    </div>
+                </article>
+
+                <article class="blog-card fade-in">
+                    <div class="blog-image">
+                        <div
+                            style="width: 100%; height: 220px; background: linear-gradient(135deg, #0077B6, #0A8F7E); display: flex; align-items: center; justify-content: center;">
+                            <i class="fas fa-building" style="font-size: 4rem; color: white;"></i>
+                        </div>
+                        <span class="blog-category">تأسيس الشركات</span>
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span><i class="fas fa-calendar"></i> 10 ديسمبر 2024</span>
+                            <span><i class="fas fa-clock"></i> 7 دقائق</span>
+                        </div>
+                        <h3>دليلك الشامل لتأسيس شركة ذات مسؤولية محدودة</h3>
+                        <p>خطوة بخطوة: كيف تؤسس شركتك الخاصة في المملكة العربية السعودية بكل سهولة...</p>
+                        <a href="#" class="read-more-link">
+                            اقرأ المزيد
+                            <i class="fas fa-arrow-left"></i>
+                        </a>
+                    </div>
+                </article>
+
+                <article class="blog-card fade-in">
+                    <div class="blog-image">
+                        <div
+                            style="width: 100%; height: 220px; background: linear-gradient(135deg, #064E3B, #0A8F7E); display: flex; align-items: center; justify-content: center;">
+                            <i class="fas fa-chart-pie" style="font-size: 4rem; color: white;"></i>
+                        </div>
+                        <span class="blog-category">الاستشارات</span>
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span><i class="fas fa-calendar"></i> 8 ديسمبر 2024</span>
+                            <span><i class="fas fa-clock"></i> 6 دقائق</span>
+                        </div>
+                        <h3>كيف تقرأ وتحلل القوائم المالية لشركتك</h3>
+                        <p>فهم التحليل المالي وأهم النسب المالية التي تساعدك في اتخاذ قرارات أفضل لشركتك...</p>
+                        <a href="#" class="read-more-link">
+                            اقرأ المزيد
+                            <i class="fas fa-arrow-left"></i>
+                        </a>
+                    </div>
+                </article>
+
+                <article class="blog-card fade-in">
+                    <div class="blog-image">
+                        <div
+                            style="width: 100%; height: 220px; background: linear-gradient(135deg, #0A8F7E, #064E3B); display: flex; align-items: center; justify-content: center;">
+                            <i class="fas fa-balance-scale" style="font-size: 4rem; color: white;"></i>
+                        </div>
+                        <span class="blog-category">الضرائب</span>
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span><i class="fas fa-calendar"></i> 5 ديسمبر 2024</span>
+                            <span><i class="fas fa-clock"></i> 4 دقائق</span>
+                        </div>
+                        <h3>ضريبة الاستقطاع: ما يجب أن تعرفه</h3>
+                        <p>شرح مبسط لضريبة الاستقطاع ومتى تُطبق وكيفية احتسابها وتقديم الإقرارات...</p>
+                        <a href="#" class="read-more-link">
+                            اقرأ المزيد
+                            <i class="fas fa-arrow-left"></i>
+                        </a>
+                    </div>
+                </article>
+
+                <article class="blog-card fade-in">
+                    <div class="blog-image">
+                        <div
+                            style="width: 100%; height: 220px; background: linear-gradient(135deg, #0077B6, #064E3B); display: flex; align-items: center; justify-content: center;">
+                            <i class="fas fa-users" style="font-size: 4rem; color: white;"></i>
+                        </div>
+                        <span class="blog-category">الموارد البشرية</span>
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span><i class="fas fa-calendar"></i> 3 ديسمبر 2024</span>
+                            <span><i class="fas fa-clock"></i> 5 دقائق</span>
+                        </div>
+                        <h3>إدارة الرواتب والأجور: نصائح للشركات الصغيرة</h3>
+                        <p>كيف تدير رواتب موظفيك بكفاءة وتتجنب الأخطاء الشائعة في احتساب المستحقات...</p>
+                        <a href="#" class="read-more-link">
+                            اقرأ المزيد
+                            <i class="fas fa-arrow-left"></i>
+                        </a>
+                    </div>
+                </article>
+
+                <article class="blog-card fade-in">
+                    <div class="blog-image">
+                        <div
+                            style="width: 100%; height: 220px; background: linear-gradient(135deg, #064E3B, #0077B6); display: flex; align-items: center; justify-content: center;">
+                            <i class="fas fa-lightbulb" style="font-size: 4rem; color: white;"></i>
+                        </div>
+                        <span class="blog-category">نصائح</span>
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span><i class="fas fa-calendar"></i> 1 ديسمبر 2024</span>
+                            <span><i class="fas fa-clock"></i> 6 دقائق</span>
+                        </div>
+                        <h3>10 أخطاء محاسبية شائعة يجب تجنبها</h3>
+                        <p>تعرف على الأخطاء المحاسبية الأكثر شيوعاً وكيفية تجنبها لحماية شركتك من المشاكل...</p>
+                        <a href="#" class="read-more-link">
+                            اقرأ المزيد
+                            <i class="fas fa-arrow-left"></i>
+                        </a>
+                    </div>
+                </article>
+            </div>
+
+            <!-- Pagination -->
+            <div style="display: flex; justify-content: center; gap: 0.5rem; margin-top: 3rem;">
+                <a href="#"
+                    style="width: 45px; height: 45px; display: flex; align-items: center; justify-content: center; border-radius: 0.5rem; background: var(--primary-gradient); color: white; font-weight: 600;">1</a>
+                <a href="#"
+                    style="width: 45px; height: 45px; display: flex; align-items: center; justify-content: center; border-radius: 0.5rem; background: var(--gray-100); color: var(--gray-600); font-weight: 600;">2</a>
+                <a href="#"
+                    style="width: 45px; height: 45px; display: flex; align-items: center; justify-content: center; border-radius: 0.5rem; background: var(--gray-100); color: var(--gray-600); font-weight: 600;">3</a>
+                <a href="#"
+                    style="width: 45px; height: 45px; display: flex; align-items: center; justify-content: center; border-radius: 0.5rem; background: var(--gray-100); color: var(--gray-600); font-weight: 600;"><i
+                        class="fas fa-arrow-left"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="section" style="background: var(--gray-50);">
+        <div class="container">
+            <div style="max-width: 600px; margin: 0 auto; text-align: center;">
+                <div class="fade-in">
+                    <i class="fas fa-envelope-open-text"
+                        style="font-size: 3rem; color: var(--primary-teal); margin-bottom: 1rem;"></i>
+                    <h2>اشترك في نشرتنا البريدية</h2>
+                    <p>احصل على آخر المقالات والنصائح المحاسبية والضريبية مباشرة في بريدك</p>
+                    <form style="display: flex; gap: 1rem; margin-top: 2rem; flex-wrap: wrap; justify-content: center;">
+                        <input type="email" placeholder="بريدك الإلكتروني"
+                            style="flex: 1; min-width: 250px; padding: 1rem 1.5rem; border: 2px solid var(--gray-200); border-radius: 0.75rem; font-size: 1rem;">
+                        <button type="submit" class="btn btn-primary">اشترك الآن</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-about">
+                    <a href="index.html" class="logo">
+                        <img src="images/logo.jpg" alt="مجموعة المتخصصون المهنيون">
+                    </a>
+                    <p>مجموعة المتخصصون المهنيون لخدمات الأعمال - شركة مهنية رائدة في تقديم خدمات المحاسبة والاستشارات
+                        المالية.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-column">
+                    <h4>روابط سريعة</h4>
+                    <ul>
+                        <li><a href="index.html"><i class="fas fa-chevron-left"></i> الرئيسية</a></li>
+                        <li><a href="about.html"><i class="fas fa-chevron-left"></i> من نحن</a></li>
+                        <li><a href="services.html"><i class="fas fa-chevron-left"></i> خدماتنا</a></li>
+                        <li><a href="blog.html"><i class="fas fa-chevron-left"></i> المدونة</a></li>
+                        <li><a href="contact.html"><i class="fas fa-chevron-left"></i> تواصل معنا</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-column">
+                    <h4>خدماتنا</h4>
+                    <ul>
+                        <li><a href="services.html"><i class="fas fa-chevron-left"></i> خدمات المحاسبة</a></li>
+                        <li><a href="services.html"><i class="fas fa-chevron-left"></i> الخدمات الضريبية</a></li>
+                        <li><a href="services.html"><i class="fas fa-chevron-left"></i> تأسيس الشركات</a></li>
+                        <li><a href="services.html"><i class="fas fa-chevron-left"></i> الاستشارات المالية</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-column">
+                    <h4>تواصل معنا</h4>
+                    <ul>
+                        <li><a href="tel:+966500000000"><i class="fas fa-phone"></i> +966 50 000 0000</a></li>
+                        <li><a href="mailto:info@psg.com.sa"><i class="fas fa-envelope"></i> info@psg.com.sa</a></li>
+                        <li><a href="#"><i class="fas fa-map-marker-alt"></i> الرياض، السعودية</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2024 مجموعة المتخصصون المهنيون. جميع الحقوق محفوظة.</p>
+                <div class="footer-bottom-links">
+                    <a href="#">سياسة الخصوصية</a>
+                    <a href="#">الشروط والأحكام</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Developer Credits -->
+    <div class="developer-credits">
+        <div class="container">
+            <div class="developer-info">
+                <span>المصور:</span>
+                <span class="dev-name">أيمن الصلوي</span>
+            </div>
+            <div class="developer-contact">
+                <a href="https://wa.me/966565347238" class="dev-contact-item" target="_blank">
+                    <i class="fab fa-whatsapp"></i>
+                    <span>0565347238</span>
+                </a>
+                <a href="tel:+966508507541" class="dev-contact-item">
+                    <i class="fas fa-phone-alt"></i>
+                    <span>0508507541</span>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Floating Action Button (FAB) - WhatsApp with + badge -->
+    <div class="fab-container" id="fabContainer">
+        <div class="fab-items">
+            <a href="tel:+966508507541" class="fab-item fab-phone" data-tooltip="اتصال">
+                <i class="fas fa-phone-alt"></i>
+            </a>
+            <a href="#" class="fab-item fab-twitter" data-tooltip="تويتر" target="_blank">
+                <i class="fab fa-twitter"></i>
+            </a>
+            <a href="#" class="fab-item fab-instagram" data-tooltip="انستقرام" target="_blank">
+                <i class="fab fa-instagram"></i>
+            </a>
+            <a href="#" class="fab-item fab-facebook" data-tooltip="فيسبوك" target="_blank">
+                <i class="fab fa-facebook-f"></i>
+            </a>
+            <a href="#" class="fab-item fab-linkedin" data-tooltip="لينكدإن" target="_blank">
+                <i class="fab fa-linkedin-in"></i>
+            </a>
+            <a href="#" class="fab-item fab-snapchat" data-tooltip="سناب شات" target="_blank">
+                <i class="fab fa-snapchat-ghost"></i>
+            </a>
+            <a href="#" class="fab-item fab-tiktok" data-tooltip="تيك توك" target="_blank">
+                <i class="fab fa-tiktok"></i>
+            </a>
+        </div>
+        <a href="https://wa.me/966565347238" class="fab-main" target="_blank" aria-label="واتساب">
+            <i class="fab fa-whatsapp"></i>
+            <span class="fab-badge" id="fabBadge"><i class="fas fa-plus"></i></span>
+        </a>
+    </div>
+
+    <!-- Back to Top -->
+    <a href="#" class="back-to-top" aria-label="العودة للأعلى">
+        <i class="fas fa-arrow-up"></i>
+    </a>
+
+    <script src="js/main.js"></script>
+    <script>
+        const fabContainer = document.getElementById('fabContainer');
+        const fabBadge = document.getElementById('fabBadge');
+        fabBadge.addEventListener('click', function (e) {
+            e.preventDefault();
+            e.stopPropagation();
+            fabContainer.classList.toggle('active');
+        });
+        document.addEventListener('click', function (e) {
+            if (!fabContainer.contains(e.target)) {
+                fabContainer.classList.remove('active');
+            }
+        });
+    </script>
+</body>
+
+</html>
